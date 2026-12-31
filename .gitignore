@@ -1,0 +1,7 @@
+practice.sqlite3*
+*.sqlite3
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
