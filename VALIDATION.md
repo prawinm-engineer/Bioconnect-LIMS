@@ -51,7 +51,7 @@ Run `python3 -m unittest -v` from the repository root. Expect all 18 tests above
 
 ## Verification report · 2 January 2027
 
-Baseline [f72c412](https://github.com/prawinm-engineer/Bioconnect-LIMS/commit/f72c412814b35ffcb945757fb0c40f7cdbb9a686). Python 3.12.16 locally. **18 of 18 tests passed**. [GitHub Actions run](https://github.com/prawinm-engineer/Bioconnect-LIMS/actions/runs/53261087231) also passed on Python 3.11.
+Baseline [f72c412](https://github.com/prawinm-engineer/biolab-connect-lims/commit/f72c412814b35ffcb945757fb0c40f7cdbb9a686). Python 3.12.16 locally. **18 of 18 tests passed**. [GitHub Actions run](https://github.com/prawinm-engineer/biolab-connect-lims/actions/runs/53261087231) also passed on Python 3.11.
 
 A separate loopback HTTP check registered QA-01 on HEM-01, simulated a packet, imported it and approved the current revision. All four commands returned HTTP 200. A final state read confirmed Approved. The check used a temporary SQLite database.
 
