@@ -99,6 +99,10 @@ A successful import writes the run, changes the sample state and records an audi
 
 ## Verification
 
+[Validation workbook](VALIDATION.md) · [Automated test runs](https://github.com/prawinm-engineer/Bioconnect-LIMS/actions/workflows/tests.yml)
+
+Follow a result from the user requirement to its acceptance test, inspect the data model and HTTP commands, or review the ALCOA+ and Part 11 gap assessments.
+
 From the project directory, run the [18 automated tests](test_lab.py).
 
 ```bash
