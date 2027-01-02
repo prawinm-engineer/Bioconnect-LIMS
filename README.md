@@ -14,11 +14,11 @@ BioLab Connect keeps the instrument message alongside the standardised readings 
 
 ## Run locally
 
-Download and extract the [project ZIP](https://github.com/prawinm-engineer/Bioconnect-LIMS/archive/refs/heads/main.zip), or run these commands with Git and Python installed.
+Download and extract the [project ZIP](https://github.com/prawinm-engineer/biolab-connect-lims/archive/refs/heads/main.zip), or run these commands with Git and Python installed.
 
 ```bash
-git clone https://github.com/prawinm-engineer/Bioconnect-LIMS.git
-cd Bioconnect-LIMS
+git clone https://github.com/prawinm-engineer/biolab-connect-lims.git
+cd biolab-connect-lims
 python3 start.py
 ```
 
@@ -99,7 +99,7 @@ A successful import writes the run, changes the sample state and records an audi
 
 ## Verification
 
-[Validation workbook](VALIDATION.md) · [Automated test runs](https://github.com/prawinm-engineer/Bioconnect-LIMS/actions/workflows/tests.yml)
+[Validation workbook](VALIDATION.md) · [Automated test runs](https://github.com/prawinm-engineer/biolab-connect-lims/actions/workflows/tests.yml)
 
 Follow a result from the user requirement to its acceptance test, inspect the data model and HTTP commands, or review the ALCOA+ and Part 11 gap assessments.
 
